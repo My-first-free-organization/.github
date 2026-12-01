@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 152
-- .github: maintenance and dependency updates (2026-11-30 13:49)
+## Sprint 153
+- .github: maintenance and dependency updates (2026-12-01 07:48)
