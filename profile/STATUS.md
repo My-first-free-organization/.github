@@ -1,1 +1,1 @@
-Platform status: green. Sprint 172.
+Platform status: green. Sprint 173.
